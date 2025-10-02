@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    text-align: center;
+    color: rgb(0, 4, 255);
+}
+.nav{
+    list-style-type: none;
+    background-color: grey;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+}
+h1{
+    margin-top: 100px;
+}
+.nav a{
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+    float: left;
+    overflow: hidden;
+}
+
+.fran{
+    margin-top: 100px;
+    height: 600PX ;
+    border-radius: 5px;
+    width: auto;
+}
+
+.giyu{
+    margin-top: 100px;
+    height: 600PX ;
+    border-radius: 5px;
+    width: auto;
+}
